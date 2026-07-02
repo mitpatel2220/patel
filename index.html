@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Sona Theorem</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <button class="sound-toggle" id="soundToggle" type="button" aria-label="Toggle soft piano">
+      <span></span>
+    </button>
+
+    <main>
+      <section class="scene hero" id="hero">
+        <div class="terminal" id="terminal" aria-live="polite"></div>
+
+        <div class="hero-title hidden" id="heroTitle">
+          <p class="eyebrow">A mathematical proof by Mit</p>
+          <h1>THE SONA THEOREM</h1>
+          <p class="hero-poem">
+            If Sona exists,<br />
+            then happiness<br />
+            is no longer<br />
+            a probability.<br />
+            It becomes certainty.
+          </p>
+          <button class="scroll-proof" data-scroll-to="#assumptions" type="button">
+            <span>Proof?</span>
+            <i></i>
+          </button>
+        </div>
+      </section>
+
+      <section class="scene assumptions" id="assumptions">
+        <div class="section-head reveal">
+          <p class="eyebrow">Every proof begins with assumptions.</p>
+          <h2>Before the conclusion, there were signs.</h2>
+        </div>
+
+        <div class="notebook-grid">
+          <article class="assumption-card reveal">
+            <p class="label">Assumption 1</p>
+            <h3>There are billions of people.</h3>
+            <p>Yet somehow... our paths intersected.</p>
+            <svg class="intersection-graph" viewBox="0 0 420 160" role="img" aria-label="Two dots meeting">
+              <path d="M24 124 C118 22 204 28 396 116" />
+              <path d="M28 42 C140 140 238 138 396 38" />
+              <circle class="dot dot-a" r="7" cx="24" cy="124" />
+              <circle class="dot dot-b" r="7" cx="28" cy="42" />
+              <circle class="meet" r="10" cx="210" cy="80" />
+            </svg>
+          </article>
+
+          <article class="assumption-card reveal">
+            <p class="label">Assumption 2</p>
+            <h3>You love numbers.</h3>
+            <p>Mit started counting memories.</p>
+            <div class="number-cloud" aria-label="Numbers becoming hearts">
+              <span>17</span><span>42</span><span>99</span><span>1.5</span><span>∞</span>
+              <span class="heart-symbol">love</span>
+            </div>
+          </article>
+
+          <article class="assumption-card reveal">
+            <p class="label">Assumption 3</p>
+            <h3>You understand equations.</h3>
+            <p>
+              I am still trying to understand how someone can make ordinary days
+              feel extraordinary.
+            </p>
+            <div class="equation-line">
+              <span>ordinary day</span>
+              <strong>+</strong>
+              <span>Sona</span>
+              <strong>=</strong>
+              <span class="pink">extraordinary</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="scene dashboard" id="statistics">
+        <div class="section-head reveal">
+          <p class="eyebrow">Research dashboard</p>
+          <h2>The Statistics of My Heart</h2>
+        </div>
+
+        <div class="stats-grid">
+          <article class="glass-card stat-card reveal">
+            <span class="metric">Sample Size</span>
+            <strong>1.5 Months</strong>
+            <div class="mini-line"></div>
+          </article>
+          <article class="glass-card stat-card reveal">
+            <span class="metric">Observation</span>
+            <strong>More smiles</strong>
+            <p>More excitement. Waiting for your messages.</p>
+          </article>
+          <article class="glass-card stat-card reveal">
+            <span class="metric">Hypothesis</span>
+            <strong>Talking to Sona makes life happier.</strong>
+          </article>
+          <article class="glass-card stat-card accepted reveal">
+            <span class="metric">Result</span>
+            <strong>Hypothesis Accepted.</strong>
+            <div class="growing-heart" aria-hidden="true"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="scene notebook" id="notebook">
+        <div class="paper reveal">
+          <p class="eyebrow">A small correction</p>
+          <div class="handwriting" id="handwriting"></div>
+          <div class="equation-morph" id="equationMorph" aria-hidden="true">
+            <span>a+b²</span>
+            <span>a+b ♥</span>
+            <span>Us ♥</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene report" id="report">
+        <article class="research-paper reveal">
+          <div class="paper-top">
+            <p class="eyebrow">Research Report</p>
+            <h2>"The Effect of One Girl on Mit's Happiness"</h2>
+          </div>
+          <div class="report-body">
+            <div class="confidence">
+              <span>Confidence Level</span>
+              <strong data-count-to="99.99">0</strong>
+              <em>%</em>
+            </div>
+            <div class="margin">
+              <span>Margin of Error</span>
+              <strong>0%</strong>
+            </div>
+            <svg class="data-curve" viewBox="0 0 580 180" role="img" aria-label="Animated happiness data curve">
+              <path class="axis" d="M36 146 H546 M36 22 V146" />
+              <path class="curve" d="M42 132 C120 128 146 96 198 96 C260 96 280 64 338 64 C410 64 426 30 536 28" />
+              <circle cx="536" cy="28" r="7" />
+            </svg>
+            <p class="result-text">Result: Subject smiles whenever Sona texts.</p>
+          </div>
+          <div class="stamp">Professor Sona ♥</div>
+        </article>
+      </section>
+
+      <section class="scene quiz" id="quiz">
+        <div class="section-head reveal">
+          <p class="eyebrow">Short viva</p>
+          <h2>Three questions. One obvious answer.</h2>
+        </div>
+
+        <div class="quiz-stack reveal" id="quizStack">
+          <article class="quiz-card active" data-question="0">
+            <p class="label">Question 1</p>
+            <h3>Who loves mathematics?</h3>
+            <button type="button" data-correct>A) Sona</button>
+            <button type="button" data-correct>B) Definitely Sona</button>
+          </article>
+          <article class="quiz-card" data-question="1">
+            <p class="label">Question 2</p>
+            <h3>Who made Mit smile unexpectedly?</h3>
+            <button type="button" data-correct>A) Sona</button>
+            <button type="button" data-correct>B) Still Sona</button>
+          </article>
+          <article class="quiz-card" data-question="2">
+            <p class="label">Question 3</p>
+            <h3>Can statistics predict how much someone can love another person?</h3>
+            <button type="button" data-correct>A) Yes</button>
+            <button type="button" data-correct>B) No, because this love is beyond the model.</button>
+          </article>
+          <div class="flower-field" id="flowerField" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="scene conclusion" id="conclusion">
+        <div class="conclusion-copy reveal">
+          <p class="line">After careful observations,</p>
+          <p class="line">countless smiles,</p>
+          <p class="line">unexpected happiness,</p>
+          <p class="line">and every beautiful conversation,</p>
+          <p class="line">I reached one conclusion.</p>
+          <h2>Q.E.D.</h2>
+          <p class="subline">(The proof is complete.)</p>
+          <button class="reveal-question" data-scroll-to="#finale" type="button">Reveal Final Question</button>
+        </div>
+      </section>
+
+      <section class="scene finale" id="finale">
+        <div class="final-heart" aria-hidden="true"></div>
+        <div class="final-copy reveal">
+          <p class="eyebrow">There remains only one question.</p>
+          <h2>
+            Sona,<br />
+            will you let me<br />
+            be the happiest variable<br />
+            in your life's equation?
+          </h2>
+          <h3>Will you be my forever?</h3>
+          <div class="final-actions">
+            <button class="yes" id="yesBtn" type="button">YES ♥</button>
+            <button class="not-yet" id="notYetBtn" type="button">Not Yet</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="successDialog">
+      <div class="success-panel">
+        <p class="eyebrow">The Sona Theorem</p>
+        <h2>Status:<br />Successfully Proven ♥</h2>
+        <p>Q.E.D.</p>
+        <button class="yes" id="againBtn" type="button">Replay</button>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
