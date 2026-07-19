@@ -15,3 +15,4 @@ Files:
 - index.html: page structure and story sections
 - styles.css: premium dark glass UI and animations
 - script.js: stars, typing, notebook, quiz, music, final celebration
+-
